@@ -40,7 +40,6 @@ const Features = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 py-12 bg-white">
 
-      {/* Brands */}
       <div className="mb-20">
         <h2 className="text-3xl font-black uppercase mb-2">
           Мы работаем с этими брендами
@@ -51,7 +50,6 @@ const Features = () => {
 
         <div className="relative flex items-center">
           <button className="absolute -left-6 z-10 p-2">
-            <img src={Vector1} alt="left" className="w-8 h-8" />
           </button>
 
           <div className="flex w-full justify-between gap-4">
@@ -67,13 +65,10 @@ const Features = () => {
             ))}
           </div>
 
-          <button className="absolute -right-6 z-10 p-2">
-            <img src={Vector2} alt="right" className="w-8 h-8" />
-          </button>
+          
         </div>
       </div>
 
-      {/* Reviews */}
       <div>
         <h2 className="text-3xl font-black uppercase mb-2">
           Отзывы наших
